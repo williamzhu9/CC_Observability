@@ -5,7 +5,7 @@ Uploads a local monthly CC statement CSV to GCS, then loads/appends it into
 a continuously growing BigQuery table.
 
 Usage:
-    python statement_loader.py --file /path/to/CCStatement-Aug2026.csv
+    python statement_loader.py --file ../CC_Statements/CCStatement-Nov26.csv
 
 Requires:
     pip install google-cloud-storage google-cloud-bigquery
